@@ -1,0 +1,20 @@
+body{
+    background:linear-gradient(135deg,#0f3d2e,#01261f);
+    font-family:tahoma;color:#fff;margin:0;padding:20px}
+    header{text-align:center;color:gold;font-size:24px}
+    .card{
+    background:rgba(0,0,0,.4);
+    margin:20px auto;
+    padding:20px;
+    border-radius:15px;
+    width:80%;
+    box-shadow:0 0 20px gold}
+    button{
+    background:gold;
+    border:none;
+    padding:10px;
+    border-radius:10px;
+    font-weight:bold}
+    .progress{background:#013220;height:8px;border-radius:5px}
+    .progress div{height:100%;width:0;background:gold}
+    

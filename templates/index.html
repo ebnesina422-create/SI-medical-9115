@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<title>Medical AI Dashboard</title>
+<link rel="stylesheet" href="/static/style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header>سامانه تصمیم‌یار پزشکی هوشمند</header>
+
+<div class="card">
+<h2>🧬 تشخیص سرطان پوست</h2>
+<input type="file" id="skinImage">
+<button onclick="skinDetect()">تحلیل</button>
+<p id="skinResult"></p>
+<div class="progress"><div id="skinBar"></div></div>
+</div>
+
+<div class="card">
+<h2>💊 تعیین دوز دارو</h2>
+<select id="geneA"><option value="normal">ژن A سالم</option><option value="mutated">جهش‌یافته</option></select>
+<select id="geneB"><option value="normal">ژن B سالم</option><option value="mutated">جهش‌یافته</option></select>
+<input id="weight" placeholder="وزن">
+<button onclick="dosage()">محاسبه</button>
+<p id="doseResult"></p>
+</div>
+
+<div class="card">
+<h2>❤️ تحلیل ECG</h2>
+<textarea id="ecgSignal"></textarea>
+<button onclick="ecg()">تحلیل</button>
+<canvas id="ecgChart"></canvas>
+<p id="ecgResult"></p>
+</div>
+
+<script src="/static/dashboard.js"></script>
+</body>
+</html>
